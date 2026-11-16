@@ -1,0 +1,9 @@
+# License scope
+
+This repository contains differently licensed materials. This notice replaces the former repository-wide MIT default; the original MIT text is preserved at LICENSES/MIT.txt.
+
+- Original firmware and source code: MIT (LICENSES/MIT.txt).
+- Original hardware and mechanical design files, wiring specifications and BOM: CERN-OHL-P-2.0 (LICENSES/CERN-OHL-P-2.0.txt).
+- Original explanatory Markdown, photographs and synthetic example data: CC-BY-4.0 (LICENSES/CC-BY-4.0.txt).
+
+Copyright (c) 2026 XhD98 for original project contributions, except where a file states otherwise. See LICENSES/README.md for boundary details and attribution.
