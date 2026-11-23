@@ -13,4 +13,4 @@ BOM_011,PLA filament,Copymaster3D,PLA Matte 1kg,175 g,179.00,16.07,31.33,2.81,ht
 BOM_012,Threaded inserts,Bossard,M3 L: 5.3mm brass,4,2.90,0.26,11.60,1.04,https://www.electrokit.com/en/threaded-insert-m3-l-5.3mm-brass-1,https://www.amazon.se/s?k=M3+heat+set+threaded+inserts+brass,,,4 inserts used per build; verify length fits the printed mount (for buttons)
 BOM_013,Hex Screw,Bossard,M3x6mm black,4,0.95,0.08,3.8,0.32,https://www.electrokit.com/en/screw-hex-socket-head-cap-m3x6-black,https://www.amazon.se/s?k=M3x6+socket+head+screws+black,,,4 screws used per build; M3x8 may also fit (for buttons)
 BOM_014,Hot glue-gun (optional),Goodbay,80W glue gun (for 11mm sticks),1,79,7.14,,,https://www.electrokit.com/en/glue-gun-80w-for-11mm-glue-sticks,https://www.amazon.se/s?k=11mm+hot+glue+gun,,,Optional reusable tool for mounting the OLED or buttons
-,,,,,,,,,,,,
+
